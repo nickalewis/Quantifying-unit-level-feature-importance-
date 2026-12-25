@@ -1,1 +1,13 @@
-This section deals with the illustrative SHAPley value example presented in the explanation section
+This section deals with the illustrative SHAPley value example presented in the explanation section 4.4 and Figure 2. This section also provides code for the example as well as code for the illustrative figure as well.
+
+Specifically we aim to describe a logistic regression of the form,
+
+$$
+\begin{align}
+logit( Pr(Y=1|X) ) &= \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3 X_3
+\end{align}
+$$
+
+We fit three of these models. One where the DGP has correlation $\rho \in \{0,0.25,0.50\}$.
+
+We calculate the marginal SHAP by sampling from the distributions $P(X_j \mid Y=0)$ and conditional SHAP by sampling from the distributions $P(X_j \mid X_{-j}=x_{-j},Y=0)$ in order to show where there is agreement and disagreement. This illustrative example goes to demonstrate the importance of accounting for covariate dependence when performing local variable importance methods.
