@@ -14,6 +14,7 @@ X_1 \mid X_2,X_3,Y &\sim \text{log-Normal}( \mu = \nu(X_2,X_3,Y),\sigma^2 = 0.25
 \end{aligned}
 $$
 
+For reproducibility the simulation seed is set to 100. The file does several things. Firstly the function provides the user the option of inputting their own data instance $x = (x_1,x_2,x_3)$ in order to compare the three $eta_0$ values across the three competing methods. The folder also allows one to customize the number of training and test samples as well as change the parameters of the model to see how these change as well. The other portions of the code allow one to gauge other accuracry measures such as (i) the sign agreement between the method and the oracle, (ii) how many times a specific method was closest, and (iii) the RMSE on the test set. Individually each is not very valuable information but altogether the use case is obvious.
 
 $$
 \begin{aligned}
