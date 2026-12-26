@@ -16,14 +16,18 @@ $$
 
 For reproducibility the simulation seed is set to 100. The file does several things. Firstly the function provides the user the option of inputting their own data instance $x = (x_1,x_2,x_3)$ in order to compare the three $eta_0$ values across the three competing methods. The folder also allows one to customize the number of training and test samples as well as change the parameters of the model to see how these change as well. The other portions of the code allow one to gauge other accuracry measures such as (i) the sign agreement between the method and the oracle, (ii) how many times a specific method was closest, and (iii) the RMSE on the test set. Individually each is not very valuable information but altogether the use case is obvious.
 
-$$
-\begin{aligned}
-X_2 \mid X_3,Y &\sim \text{Ber}(\pi(X_3,Y)) \\
-\text{logit}(\pi(X_3,Y)) &= \alpha_0 + \alpha_1 X_3
-+ \alpha_2 \log(1+|X_3|) \\
-&\quad + Y\left(\beta_0 + \beta_1 X_3
-+ \beta_2 \log(1+|X_3|)\right) \\
-\boldsymbol{\alpha} &= (-1,0.8,0.5) \\
-\boldsymbol{\beta} &= (2,0,0)
-\end{aligned}
-$$
+## Requirements
+
+Install the R packages used by the scripts:
+
+```r
+install.packages(c(
+  "dbarts", "splines", "data.table", "mvtnorm", "dplyr", "tidyr",
+  "ggplot2"
+```
+The scripts were checked with R 4.4.1 and these direct dependency versions:
+`boot` 1.3-30, `mixtools` 2.0.0.1, `coda` 0.19-4.1, `dplyr` 1.1.4,
+`MCMCpack` 1.7-1, `DirichletReg` 0.7-2, `mvtnorm` 1.3-3,
+`MASS` 7.3-60.2, `scales` 1.4.0, `invgamma` 1.2,
+`truncnorm` 1.0-9, and `sn` 2.1.1. Exact seeded draws may depend on the
+R and package versions and numerical libraries.
