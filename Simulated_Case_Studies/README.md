@@ -13,3 +13,12 @@ This file contains the analysis functions used in the manuscript to evaluate the
 
 
 For reproducibility, the simulation seed is set to 10.
+
+
+## Simulation Results
+
+The simulation results required to reproduce Tables 2–4
+are available through [GitHub Releases](https://github.com/nickalewis/Quantifying-unit-level-feature-importance-/releases/tag/v1.0.0).
+
+Download the five .rda files and place them in the results/
+directory before running the table generation script.
