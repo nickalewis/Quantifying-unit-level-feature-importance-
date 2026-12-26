@@ -11,3 +11,12 @@ $$
 We fit three of these models. One where the DGP has correlation $\rho \in \{0,0.25,0.50\}$.
 
 We calculate the marginal SHAP by sampling from the distributions $P(X_j \mid Y=0)$ and conditional SHAP by sampling from the distributions $P(X_j \mid X_{-j}=x_{-j},Y=0)$ in order to show where there is agreement and disagreement. This illustrative example goes to demonstrate the importance of accounting for covariate dependence when performing local variable importance methods.
+
+Under this DGP the marginal SHAPley values and the conditional SHAPley values have elegant forms. Specifically, let $\nu_M(x_j)$ denote the marginal SHAPley value and $\nu_C(x_j)$ denote the conditional SHAPley value. They take the form,
+
+$$
+\begin{align}
+\nu_C(x_j) &= \nu_M(x_j) + \frac{\rho(3+2\rho)}{2(1+\rho)(1+2\rho)}(x_j - \bar{x})\\
+\nu_M(x_j) &= \frac{x_j}{1+2\rho}
+\end{align}
+$$
