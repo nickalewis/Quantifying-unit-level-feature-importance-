@@ -20,3 +20,15 @@ $$
 \nu_M(x_j) &= \frac{x_j}{1+2\rho}
 \end{align}
 $$
+
+
+## Requirements
+
+Install the R packages used by the scripts:
+
+```r
+install.packages(c("mvtnorm", "ggplot2", "patchwork"))
+```
+
+The scripts were checked with R 4.4.1 and these direct dependency versions:
+`mvtnorm` 1.1-3, `ggplot2` 3.4.0, and `patchwork` 1.1.2. 
